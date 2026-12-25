@@ -12,3 +12,12 @@ intern：PWC audit， swhy industry research， RSM consult
 
 好吧暂时先写到这里，熟练使用Excel，SQL也会一些增删查改
 ---
+
+
+---
+
+## Personal site demo
+
+[Open the first demo source](./index.html)
+
+This is an early version. The visual style and project sections will be refined later.
